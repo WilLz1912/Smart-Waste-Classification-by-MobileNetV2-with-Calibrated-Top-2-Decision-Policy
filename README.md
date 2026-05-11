@@ -1,4 +1,4 @@
-# Smart Waste Classification — MobileNetV2
+# Smart Waste Classification - MobileNetV2
 
 Dự án phân loại loại rác chiếm ưu thế trong thùng xe rác, sử dụng MobileNetV2 pretrained ImageNet. Bài toán image classification 1 nhãn/ảnh với 5 class: `plastic`, `metal`, `paper`, `bag_other`, `mixed`.
 
